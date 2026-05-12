@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# OCR output/cache
+outputs/
+*.log
+
+# Test images
+test_images/
+samples/
+
+# OS files
+.DS_Store
+Thumbs.db
